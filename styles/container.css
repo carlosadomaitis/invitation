@@ -5,12 +5,13 @@
     & .main-container{
         width: 67%;
         height: 100%;
-        border: solid 1px;
+        overflow-y: auto;
+        overflow-x: hidden;
     }
 
     & .aside-container{
         width: 33%;
         height: 100%;
-        border: solid 1px;
+        overflow: hidden;
     }
 }
