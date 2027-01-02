@@ -1,0 +1,21 @@
+.image-container{
+    display: flex;
+    position: relative;
+}
+
+.aside-content-wrapper{
+    position: absolute;
+    width: 21rem;
+    height: 9rem;
+    top: 2rem;
+    left: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+
+    & p{
+        font: var(--text-aside);
+        color: var(--text-heading);
+    }
+}

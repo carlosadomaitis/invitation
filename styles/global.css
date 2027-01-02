@@ -5,13 +5,15 @@
 }
 
 :root{
-    --font-sans: "open sans", sans serif;
-    --font-baloo: "baloo 2", sans serif;
-    --text-aside: 300 1rem/auto var(--font-sans);
-    --text-title: 700 1.75rem/auto var(--font-baloo);
-    --text-subtitle: 700 1.125rem/auto var(--font-baloo);
-    --text-sm: 400 0.875rem/auto var(--font-sans);
-    --text-placeholder: 400 1rem/auto var(--font-sans);
-    --text-error: 400 0.75rem/auto var(--font-sans);
-    --text-invite-button: 600 1rem/auto var(--font-sans);
+    --font-sans: "open sans", sans-serif;
+    --font-baloo: "baloo 2", sans-serif;
+    --text-aside: 300 1rem/1 var(--font-sans);
+    --text-title: 700 1.75rem/1 var(--font-baloo);
+    --text-subtitle: 700 1.125rem/1 var(--font-baloo);
+    --text-sm: 400 0.875rem/1 var(--font-sans);
+    --text-placeholder: 400 1rem/1 var(--font-sans);
+    --text-error: 400 0.75rem/1 var(--font-sans);
+    --text-invite-button: 600 1rem/1 var(--font-sans);
+
+    --text-heading: #F9F9F9;
 }
