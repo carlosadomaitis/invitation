@@ -1,12 +1,15 @@
 .container{
     height: 100vh;
     display: flex;
+    margin: 0;
+    padding: 0;
 
     & .main-container{
         width: 67%;
         height: 100%;
         overflow-y: auto;
         overflow-x: hidden;
+        padding: 5rem 8.125rem;
     }
 
     & .aside-container{

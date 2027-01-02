@@ -1,0 +1,59 @@
+h1{
+    font: var(--text-title);
+    color: var(--text-heading);
+    margin-bottom: 2.6rem;
+}
+
+.main-container{
+    background-color: var(--body-color);
+    display: flex;
+    flex-direction: column;
+}
+
+legend{
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: 1.5rem;
+
+    & p{
+        padding-top: 2px;
+        font: var(--text-subtitle);
+        color: var(--text-heading);
+    
+    }
+    
+}
+
+fieldset{
+    border: none;
+}
+
+.input-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    
+    & label{
+        font: var(--text-sm);
+        color: var(--text-body);
+    }
+
+    & input{
+        border-radius: .5rem;
+        border: 1px solid var(--input-stroke);
+        background-color: var(--input-base);
+        height: 3rem;
+        padding: 1rem;
+
+        &::placeholder{
+            font: var(--text-placeholder);
+            color: var(--input-placeholder);
+        }
+
+        &:focus{
+            border-color: var(--brand-light);
+            outline: none;
+        }
+    }
+}

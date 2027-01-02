@@ -16,4 +16,11 @@
     --text-invite-button: 600 1rem/1 var(--font-sans);
 
     --text-heading: #F9F9F9;
+    --text-body: #C8CDD0;
+    --body-color: #212427;
+    --brand-light: #59B2FF;
+
+    --input-base: #1C1F21;
+    --input-stroke: #363B40;
+    --input-placeholder: #869198;
 }
